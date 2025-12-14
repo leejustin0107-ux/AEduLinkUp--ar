@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduLinkUp AR Session (Offline AI)</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="phone-frame">
+
+  <!-- Mentor Video -->
+  <div class="video-container">
+    <video id="mentorVideo" autoplay loop></video>
+    <div id="subtitleOverlay">Click 🌐 to translate!</div>
+  </div>
+
+  <!-- Student Video -->
+  <div class="video-container">
+    <video id="studentVideo" autoplay playsinline muted></video>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button id="startBtn" title="Start"><i class="fas fa-play"></i></button>
+    <button id="muteBtn" title="Mute/Unmute"><i class="fas fa-microphone"></i></button>
+    <button id="endBtn" title="End"><i class="fas fa-phone-slash"></i></button>
+
+    <!-- New buttons -->
+    <button id="speakerBtn" title="Speaker"><i class="fas fa-volume-up"></i></button>
+    <button id="chatBtn" title="Chat"><i class="fas fa-comment"></i></button>
+    <button id="arBtn" title="AR Overlay"><i class="fas fa-vector-square"></i></button>
+    <button id="translateBtn" title="Offline AI Translation"><i class="fas fa-language"></i></button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<!--node server.js-->
+<!--http://localhost:3000-->
